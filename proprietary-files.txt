@@ -26,10 +26,6 @@ vendor/firmware/bcm4375B1_murata.hcd
 vendor/firmware/bcm4375B1_semco.hcd
 vendor/firmware/bcm4375B1_semco_sem.hcd
 
-## Camera - from beyond1lte - G973FXXSEGVA9
-vendor/lib64/hw/camera.exynos9820.so|2399a48b9e4187a8f2de083c21f8d99767bee62b
-vendor/lib64/libexynoscamera3.so|a7a07bac6fe5d0bb3dd01dbcde27eac56cc7954d|a7a07bac6fe5d0bb3dd01dbcde27eac56cc7954d
-
 ## Camera Firmware
 vendor/firmware/fimc_is_fw_mcu.bin
 vendor/firmware/fimc_is_lib.bin
